@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/update-home-articles.mjs"
+  command = "true"
   publish = "."
 
 [[edge_functions]]
