@@ -1,3 +1,16 @@
+# Retire the personal About pages and send old URLs to each language's home page.
+https://www.waltham.dk/om.html https://www.waltham.dk/dk/ 301!
+https://waltham.dk/om.html https://www.waltham.dk/dk/ 301!
+https://www.waltham.dk/about.html https://www.waltham.dk/en/ 301!
+https://waltham.dk/about.html https://www.waltham.dk/en/ 301!
+https://www.waltham.dk/en/about.html https://www.waltham.dk/en/ 301!
+https://www.waltham.no/en/about.html https://www.waltham.dk/en/ 301!
+https://waltham.no/en/about.html https://www.waltham.dk/en/ 301!
+https://www.waltham.no/no/om.html https://www.waltham.no/no/ 301!
+https://www.waltham.no/om.html https://www.waltham.no/no/ 301!
+https://waltham.no/no/om.html https://www.waltham.no/no/ 301!
+https://waltham.no/om.html https://www.waltham.no/no/ 301!
+
 # Route the old Norwegian market-entry address to its Norwegian content.
 https://www.waltham.no/norge-danmark https://www.waltham.no/no/norge-danmark.html 301!
 https://www.waltham.no/norge-danmark.html https://www.waltham.no/no/norge-danmark.html 301!
